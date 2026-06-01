@@ -1,0 +1,38 @@
+[
+  {
+    "transaction_id": "tx-001",
+    "sender": "Alice",
+    "receiver": "CoffeeShop",
+    "amount": 12.50
+  },
+  {
+    "transaction_id": "tx-002",
+    "sender": "Bob",
+    "receiver": "BookStore",
+    "amount": 38.20
+  },
+  {
+    "transaction_id": "tx-003",
+    "sender": "Alice",
+    "receiver": "GroceryMarket",
+    "amount": 74.15
+  },
+  {
+    "transaction_id": "tx-004",
+    "sender": "Charlie",
+    "receiver": "CoffeeShop",
+    "amount": 8.75
+  },
+  {
+    "transaction_id": "tx-005",
+    "sender": "Bob",
+    "receiver": "GroceryMarket",
+    "amount": 45.40
+  },
+  {
+    "transaction_id": "tx-006",
+    "sender": "Alice",
+    "receiver": "BookStore",
+    "amount": 19.99
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "fhe-offchain-ethereum",
+  "version": "1.0.0",
+  "description": "Educational demo of off-chain FHE computations over encrypted transaction data with Ethereum result commitments.",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:localhost": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.18"
+  }
+}
